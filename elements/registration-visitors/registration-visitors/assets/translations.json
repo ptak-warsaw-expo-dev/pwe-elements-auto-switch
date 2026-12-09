@@ -82,5 +82,11 @@
     "ticket": "Tu entrada para la<br>feria",
     "ticket_industry": "Tu entrada para la industria",
     "statement_medicine": "Declaro que soy representante del sector médico / sanitario (incluido médico, enfermero, farmacéutico, representante de una institución sanitaria, distribuidor o fabricante de dispositivos médicos) y me registro con fines profesionales relacionados con mi actividad."
+  },
+  "nl_NL": {
+    "step_1_of_2": "Stap 1 van 2",
+    "ticket": "Uw ticket voor de<br>beurs",
+    "ticket_industry": "Uw branche ticket",
+    "statement_medicine": "Ik verklaar dat ik een vertegenwoordiger ben van de medische / gezondheidszorgsector (waaronder arts, verpleegkundige, apotheker, vertegenwoordiger van een medische instelling, distributeur of fabrikant van medische hulpmiddelen) en dat ik mij registreer voor professionele doeleinden die verband houden met mijn activiteit."
   }
 }

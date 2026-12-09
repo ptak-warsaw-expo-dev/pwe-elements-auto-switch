@@ -190,17 +190,17 @@
         }
     }
 
-    function removeInternalUtmCookie() {
-        const cookie = document.cookie.split('; ').find(function (row) {
-            return row.indexOf('utm_params=') === 0;
-        });
-        if (!cookie) return;
+    // function removeInternalUtmCookie() {
+    //     const cookie = document.cookie.split('; ').find(function (row) {
+    //         return row.indexOf('utm_params=') === 0;
+    //     });
+    //     if (!cookie) return;
 
-        const value = decodeURIComponent(cookie.substring('utm_params='.length));
-        if (/utm_source=(byli|premium|platyna)(?:&|$)/i.test(value)) {
-            document.cookie = 'utm_params=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; SameSite=Lax';
-        }
-    }
+    //     const value = decodeURIComponent(cookie.substring('utm_params='.length));
+    //     if (/utm_source=(byli|premium|platyna)(?:&|$)/i.test(value)) {
+    //         document.cookie = 'utm_params=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; SameSite=Lax';
+    //     }
+    // }
 
     function init() {
         const root = getRoot();
@@ -210,7 +210,7 @@
         updateCountry(root);
         observeCountry(root);
         bindStorage(root);
-        removeInternalUtmCookie();
+        // removeInternalUtmCookie();
 
         if (root.dataset.pweRegistrationRootBound !== '1') {
             root.dataset.pweRegistrationRootBound = '1';

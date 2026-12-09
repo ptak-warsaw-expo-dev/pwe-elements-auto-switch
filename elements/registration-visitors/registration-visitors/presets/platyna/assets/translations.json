@@ -68,5 +68,10 @@
     "vip_invitation": "La invitación VIP incluye",
     "concierge_service": "servicio de conserjería",
     "VIP_zone": "Zona VIP ROOM"
+  },
+  "nl_NL": {
+    "vip_invitation": "De VIP-uitnodiging omvat",
+    "concierge_service": "Concierge service",
+    "VIP_zone": "VIP ROOM Zone"
   }
 }

@@ -24,9 +24,14 @@ class Registration_Visitors {
         $element_type = $data['types'][0];
         $element_slug = 'registration-visitors';
 
-        $source_utm = isset($_GET['utm_source'])
-            ? sanitize_key(wp_unslash($_GET['utm_source']))
-            : '';
+        $source_utm = '';
+
+        if (isset($_GET['utm_source'])) {
+            $source_utm = sanitize_key(wp_unslash($_GET['utm_source']));
+        } elseif (!empty($_COOKIE['utm_params'])) {
+            parse_str(wp_unslash($_COOKIE['utm_params']), $utm_params);
+            $source_utm = sanitize_key($utm_params['utm_source'] ?? '');
+        }
 
         // Sesja jest uruchamiana do zapisu utm_source, ale natychmiast zamykamy jej zapis
         if (in_array($source_utm, ['byli', 'premium', 'platyna'], true)) {
@@ -134,17 +139,17 @@ class Registration_Visitors {
         add_filter('gform_confirmation', [__CLASS__, 'add_utm_to_confirmation_redirect'], 10, 4);
     }
 
-    private static function register_session_handler() {
+    // private static function register_session_handler() {
 
-        if (self::$session_registered) {
-            return;
-        }
+    //     if (self::$session_registered) {
+    //         return;
+    //     }
 
-        self::$session_registered = true;
+    //     self::$session_registered = true;
 
-        add_action('gform_after_submission', [__CLASS__, 'entry_to_session'], 10, 2);
+    //     add_action('gform_after_submission', [__CLASS__, 'entry_to_session'], 10, 2);
 
-    }
+    // }
 
     public static function entry_to_session($entry, $form) {
 

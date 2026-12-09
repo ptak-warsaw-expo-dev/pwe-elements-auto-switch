@@ -48,12 +48,16 @@
     "exhibitor_registration_text": "Kérjen standot<br>Töltse ki az alábbi űrlapot, és felvesszük Önnel a kapcsolatot, hogy bemutassuk a kiállítási terület és a stand építésének kedvezményes díjait*.<br>*korlátozott ideig érvényes ajánlat",
     "exhibitor_registration_title": "FOGLALJON STANDOT"
   },
-    "fr_FR": {
-        "exhibitor_registration_text": "Demandez un stand<br>Remplissez le formulaire ci-dessous et nous vous contacterons pour vous présenter des tarifs préférentiels* pour l'espace d'exposition et la construction du stand.<br>*offre limitée dans le temps",
-        "exhibitor_registration_title": "RÉSERVEZ UN STAND"
-    },
-    "es_ES": {
-        "exhibitor_registration_text": "Solicite un stand<br>Complete el siguiente formulario y nos pondremos en contacto con usted para presentarle tarifas preferenciales* para el espacio de exposición y la construcción del stand.<br>*oferta por tiempo limitado",
-        "exhibitor_registration_title": "RESERVE UN STAND"
-    }
+  "fr_FR": {
+    "exhibitor_registration_text": "Demandez un stand<br>Remplissez le formulaire ci-dessous et nous vous contacterons pour vous présenter des tarifs préférentiels* pour l'espace d'exposition et la construction du stand.<br>*offre limitée dans le temps",
+    "exhibitor_registration_title": "RÉSERVEZ UN STAND"
+  },
+  "es_ES": {
+    "exhibitor_registration_text": "Solicite un stand<br>Complete el siguiente formulario y nos pondremos en contacto con usted para presentarle tarifas preferenciales* para el espacio de exposición y la construcción del stand.<br>*oferta por tiempo limitado",
+    "exhibitor_registration_title": "RESERVE UN STAND"
+  },
+  "nl_NL": {
+    "exhibitor_registration_text": "Vraag een stand aan<br>Vul het onderstaande formulier in en wij nemen contact met u op om u de voorkeurstarieven* voor de tentoonstellingsruimte en standbouw te presenteren.<br>*tijdelijk aanbod",
+    "exhibitor_registration_title": "BOEK EEN STAND"
+  }
 }

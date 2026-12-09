@@ -34,15 +34,6 @@ class Confirmation_Visitors_Registration {
             }
         }
 
-        error_log('=== PWE SESSION READ CONFIRMATION ===');
-error_log('REQUEST URI: ' . ($_SERVER['REQUEST_URI'] ?? ''));
-error_log('SESSION ID: ' . session_id());
-error_log('COOKIE PHPSESSID: ' . ($_COOKIE['PHPSESSID'] ?? 'BRAK'));
-error_log(
-    'PWE REG ENTRY: ' .
-    print_r($_SESSION['pwe_reg_entry'] ?? 'BRAK', true)
-);
-
         $source_utm = isset($_GET['utm_source'])
             ? sanitize_key(wp_unslash($_GET['utm_source']))
             : sanitize_key(
@@ -69,7 +60,9 @@ error_log(
         $preset_file = $data['presets'][$group] ?? null;
 
         if ($preset_file && file_exists($preset_file)) {
+
             /* <-------------> General code start <-------------> */
+
             $lang = PWE_Functions::lang();
             $form_id = PWE_Functions::get_gf_form_id('Rejestracja');
 
