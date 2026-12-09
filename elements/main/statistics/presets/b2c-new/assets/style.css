@@ -213,3 +213,18 @@
     white-space: nowrap;
     margin-left: 16px;
 }
+
+/* B2C-NEW white theme (page-main: change_theme_color="true") */
+#pweElementsAutoSwitch.pwe-theme-white .pwe-video { background-color: #ffffff !important; color: #18181b !important; border-color: #e4e4e7 !important; }
+
+#pweElementsAutoSwitch.pwe-theme-white .pwe-video__stat-value, #pweElementsAutoSwitch.pwe-theme-white .pwe-video__video-title {
+    color: var(--accent-color);
+}
+/* #pweElementsAutoSwitch.pwe-theme-white .pwe-video__title,
+#pweElementsAutoSwitch.pwe-theme-white .pwe-video__video-title { color: #18181b !important; }
+#pweElementsAutoSwitch.pwe-theme-white .pwe-video__stat-item,
+#pweElementsAutoSwitch.pwe-theme-white .pwe-video__item { background-color: #f7f8fa !important; border-color: #e4e4e7 !important; color: #18181b; }
+
+#pweElementsAutoSwitch.pwe-theme-white .pwe-video__description,
+#pweElementsAutoSwitch.pwe-theme-white .pwe-video__stat-label,
+#pweElementsAutoSwitch.pwe-theme-white .pwe-video__header p { color: #52525b !important; } */

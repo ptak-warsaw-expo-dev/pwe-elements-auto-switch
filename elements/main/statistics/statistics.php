@@ -1,4 +1,3 @@
-
 <?php
 if (!defined('ABSPATH')) exit;
 
@@ -59,7 +58,7 @@ class Statistics {
         ));
     }
 
-    // Sumowanie statystyk wydarzeń połączonych.
+
     private static function combined_stats($events) {
         $sum = [
             'pwe_visitors', 'pwe_visitors_foreign', 'pwe_exhibitors', 'pwe_area',
@@ -68,10 +67,18 @@ class Statistics {
 
         $max = ['pwe_countries', 'pwe_countries_prev'];
         $stats = array_fill_keys(array_merge($sum, $max), 0);
+        $seen = array_fill_keys($sum, []);
 
         foreach (self::associate_domains($events) as $domain) {
+
+            if (self::stat('pwe_edition', $domain) === 1) continue;
+
             foreach ($sum as $key) {
-                $stats[$key] += self::stat($key, $domain);
+                $value = self::stat($key, $domain);
+                if ($value <= 0 || isset($seen[$key][$value])) continue;
+
+                $seen[$key][$value] = true;
+                $stats[$key] += $value;
             }
 
             foreach ($max as $key) {
@@ -84,6 +91,7 @@ class Statistics {
 
         return $stats;
     }
+
 
     public static function render($group = '', $params = [], $atts = []) {
         $data = self::get_data();

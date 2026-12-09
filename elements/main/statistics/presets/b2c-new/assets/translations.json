@@ -208,5 +208,20 @@
     "previous_editions": "Ediciones anteriores",
     "pwe_video_description": "No tienes que creernos solo por nuestra palabra. Vea cómo nos divertimos en años anteriores. Pura adrenalina, humo de neumáticos y las máquinas más hermosas a través del objetivo.",
     "fair_summary": "Resumen de la feria "
+  },
+  "nl_NL": {
+    "estimates": "Schattingen",
+    "statistics": "Statistieken",
+    "edition": " editie",
+    "reg_url": "/nl/registratie/",
+    "buy_ticket": "Koop een ticket",
+    "registration": "Registratie",
+    "visitors": "Bezoekers",
+    "visitors_abroad": "Inclusief uit het buitenland",
+    "exhibitors": "Exposanten",
+    "area": "Tentoonstellingsruimte",
+    "previous_editions": "Vorige edities",
+    "pwe_video_description": "U hoeft ons niet alleen op ons woord te geloven. Bekijk hoe we plezier hadden in voorgaande jaren. Pure adrenaline, bandenrook en de mooiste machines door de lens.",
+    "fair_summary": "Beurs samenvatting "
   }
 }

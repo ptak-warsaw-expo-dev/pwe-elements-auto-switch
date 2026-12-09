@@ -37,6 +37,10 @@
   flex-direction: column;
   justify-content: space-between;
   gap: 18px;
+  background-image: url('/doc/background.webp');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
 }
 .pwe-combined-stats__title {
   font-size: 36px !important;
@@ -48,7 +52,7 @@
 
 .pwe-combined-stats__subtitle {
   font-size: 14px;
-  color: white;
+  color: white !important;
   font-weight: 600;
   display: block;
   margin-top: 4px;

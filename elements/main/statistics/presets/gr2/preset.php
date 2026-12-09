@@ -33,7 +33,7 @@ $output .= '
         </div>
       </div>
       <div class="pwe-statistics__title-logo">
-        <img src="/doc/logo-color.webp">
+        <img src="/doc/logo-color.webp" alt="'. esc_attr(do_shortcode(PWE_Functions::languageChecker('[trade_fair_name]', '[trade_fair_name_eng]'))) .'">
       </div>
     </div>
 
@@ -183,7 +183,7 @@ $output .= '
 
               </div>
 
-              <img class="pwe-statistics__map-svg" src="/wp-content/plugins/pwe-media/media/world_map.webp"/>
+              <img class="pwe-statistics__map-svg" src="/wp-content/plugins/pwe-media/media/world_map.webp" alt=""/>
 
           </div>';
         }
@@ -277,7 +277,7 @@ $output .= '
 
                                 $output .= '
                                 <div class="pwe-combined-stats__associate-item">
-                                    <span class="pwe-combined-stats__associate-logo"><img src="https://'. htmlspecialchars($associate_domain) .'/doc/logo-x-pl.webp" /></span>
+                                    <span class="pwe-combined-stats__associate-logo"><img src="https://'. htmlspecialchars($associate_domain) .'/doc/logo-x-pl.webp" alt="'. esc_attr($associate_domain) .'" /></span>
                                 </div>';
                             }
                         }

@@ -384,5 +384,33 @@
     "block_composition": "Composición del bloque",
     "combined_stats_disclaimer_text": "Los datos presentados incluyen estadísticas combinadas de todo el bloque ferial, no de un evento individual",
     "combined_block_statistics_subtitle": "Estadísticas combinadas de todo el bloque ferial"
+  },
+  "nl_NL": {
+    "statistics": "Statistieken",
+    "industry_visitors_nth": "Industriebezoekers van de {number}e editie",
+    "industry_visitors_1st": "Industriebezoekers van de 1e editie",
+    "industry_visitors_2nd": "Industriebezoekers van de 2e editie",
+    "industry_visitors_3rd": "Industriebezoekers van de 3e editie",
+    "estimates_1st": "Schattingen van de 1e editie",
+    "visitors": "Bezoekers",
+    "countries": "Landen",
+    "poland": "Polen -",
+    "abroad": "Buitenland -",
+    "exhibition_space": "Tentoonstellings<br>ruimte",
+    "exhibitors": "Exposanten",
+    "logo_url": "/doc/logo-color-en.webp",
+    "surface": "Oppervlakte",
+    "in_numbers": "in cijfers",
+    "numbers": "Cijfers die voor zichzelf spreken",
+    "registration_link": "/nl/registratie/",
+    "registration_text": "Registratie",
+    "from_abroad": "waarvan uit het buitenland",
+    "logo-x-link": "/doc/logo-x-en.webp",
+    "fair_logo": "Beurslogo",
+    "trade_fair_block": "Beursblok",
+    "combined_statistics": "Gecombineerde statistieken",
+    "block_composition": "Blok samenstelling",
+    "combined_stats_disclaimer_text": "De gepresenteerde gegevens omvatten gecombineerde statistieken voor het hele beursblok, niet voor een enkel evenement",
+    "combined_block_statistics_subtitle": "Gecombineerde statistieken voor het hele beursblok"
   }
 }

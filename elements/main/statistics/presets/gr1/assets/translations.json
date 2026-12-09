@@ -180,5 +180,18 @@
     "visitors_abroad": "Incluyendo del extranjero",
     "exhibitors": "Expositores",
     "area": "Espacio de exposición"
+  },
+  "nl_NL": {
+    "estimates": "Schattingen",
+    "statistics": "Statistieken",
+    "edition": " editie",
+    "reg_url": "/nl/registratie/",
+    "ticket_url": "/en/buy-ticket/",
+    "buy_ticket": "Koop een ticket",
+    "registration": "Registratie",
+    "visitors": "Bezoekers",
+    "visitors_abroad": "Inclusief uit het buitenland",
+    "exhibitors": "Exposanten",
+    "area": "Tentoonstellingsruimte"
   }
 }

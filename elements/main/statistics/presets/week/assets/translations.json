@@ -82,5 +82,11 @@
     "days": "días de networking e inspiración",
     "visitors": "visitantes tomadores de decisiones y líderes",
     "meetings": "reuniones con empresas clave"
+  },
+  "nl_NL": {
+    "events": "evenementen op één plek",
+    "days": "dagen van netwerken en inspiratie",
+    "visitors": "bezoekende beslissers en leiders",
+    "meetings": "ontmoetingen met belangrijke bedrijven"
   }
 }

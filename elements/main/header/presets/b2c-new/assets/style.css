@@ -126,12 +126,14 @@
 
 .pwe-element-auto-switch .pwe-header__buttons {
     display: flex;
+    flex-wrap: wrap;
     gap: 16px;
     margin-top: 8px;
 }
 
 .pwe-element-auto-switch .pwe-header .pwe-btn-container {
     position: relative;
+    padding-top: 0;
 }
 
 .pwe-element-auto-switch .pwe-header .pwe-btn {
@@ -234,3 +236,7 @@
         width: 100%;
     }
 }
+
+/* Header retains its media overlay for white text contrast; outer layout becomes white. */
+#pweElementsAutoSwitch.pwe-theme-white { background: #ffffff !important; }
+#pweElementsAutoSwitch.pwe-theme-white .pwe-header { background-color: #ffffff; }

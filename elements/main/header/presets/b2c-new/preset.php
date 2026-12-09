@@ -72,13 +72,26 @@ $output .= '
                             '. ($b2c ? PWE_Functions::languageChecker('Kup bilet teraz', 'Buy ticket now') : PWE_Functions::multi_translation('register') . ' ' . PWE_Functions::multi_translation('free_ticket')).'
                         </a>
                     </div>
+
                     <div class="pwe-btn-container hidden-mobile">
                         <a class="pwe-btn btn-exhibitors"
                            href="'. PWE_Functions::multi_translation('link_to_registration_exh') .'"
                            alt="'. PWE_Functions::multi_translation('link_to_registration_text_exh') .'">
                             '. PWE_Functions::multi_translation('become_exhibitor') .'
                         </a>
-                    </div>
+                    </div>';
+
+                    if ($active_current_fair_plan) {
+                        $output .= '
+                        <div class="pwe-btn-container">
+                            <a class="pwe-btn btn-exhibitors"
+                            href="'. (PWE_Functions::lang_pl() ? '/plan-targow/' : '/en/fair-plan/') .'"
+                            alt="'. PWE_Functions::multi_translation('fair_plan') .'">
+                            '. PWE_Functions::multi_translation('fair_plan') .'
+                            </a>
+                        </div>';
+                    }
+                    $output .= '
 
                 </div>
             </div>';

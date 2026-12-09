@@ -14,7 +14,8 @@
         "become_exhibitor": "Zostań<br>Wystawcą",
         "europe_text": "w Europie Środkowo-Wschodniej",
         "tickets": "Bilety",
-        "join_us": "Dołącz do nas"
+        "join_us": "Dołącz do nas",
+        "fair_plan":"Plan Targów"
     },
     "en_US": {
         "premier_edition": "Premier Edition",
@@ -31,7 +32,8 @@
         "become_exhibitor": "Become<br>an Exhibitor",
         "europe_text": "in Central and Eastern Europe",
         "tickets": "Tickets",
-        "join_us": "Join us"
+        "join_us": "Join us",
+        "fair_plan":"Trade Fair Plan"
     },
     "de_DE": {
         "premier_edition": "Premiere Edition",
@@ -48,7 +50,8 @@
         "become_exhibitor": "Aussteller<br>werden",
         "europe_text": "in Mittel- und Osteuropa",
         "tickets": "Tickets",
-        "join_us": "Begleiten Sie uns"
+        "join_us": "Begleiten Sie uns",
+        "fair_plan":"Messeplan"
     },
     "cs_CZ": {
         "premier_edition": "Premiérový ročník",
@@ -65,7 +68,8 @@
         "become_exhibitor": "Staňte se<br>vystavovatelem",
         "europe_text": "ve střední a východní Evropě",
         "tickets": "Vstupenky",
-        "join_us": "Připojte se k nám"
+        "join_us": "Připojte se k nám",
+        "fair_plan":"Plán veletrhu"
     },
     "it_IT": {
         "premier_edition": "Edizione inaugurale",
@@ -82,7 +86,8 @@
         "become_exhibitor": "Diventa<br>Espositore",
         "europe_text": "nell'Europa centro-orientale",
         "tickets": "Biglietti",
-        "join_us": "Unisciti a noi"
+        "join_us": "Unisciti a noi",
+        "fair_plan":"Piano della Fiera"
     },
     "lt_LT": {
         "premier_edition": "Premjerinis leidimas",
@@ -99,7 +104,8 @@
         "become_exhibitor": "Tapkite<br>dalyviu",
         "europe_text": "Vidurio ir Rytų Europoje",
         "tickets": "Bilietai",
-        "join_us": "Prisijunkite prie mūsų"
+        "join_us": "Prisijunkite prie mūsų",
+        "fair_plan":"Parodos planas"
     },
     "lv_LV": {
         "premier_edition": "Pirmizrādes izdevums",
@@ -116,7 +122,8 @@
         "become_exhibitor": "Kļūstiet par<br>izstādes dalībnieku",
         "europe_text": "Centrālajā un Austrumeiropā",
         "tickets": "Biļetes",
-        "join_us": "Pievienojies mums"
+        "join_us": "Pievienojies mums",
+        "fair_plan":"Izstādes plāns"
     },
     "sk_SK": {
         "premier_edition": "Premiérový ročník",
@@ -133,7 +140,8 @@
         "become_exhibitor": "Staňte sa<br>vystavovateľom",
         "europe_text": "v strednej a východnej Európe",
         "tickets": "Vstupenky",
-        "join_us": "Pridajte se k nám"
+        "join_us": "Pridajte se k nám",
+        "fair_plan":"Plán výstavy"
     },
     "uk": {
         "premier_edition": "Прем'єрний випуск",
@@ -150,7 +158,8 @@
         "become_exhibitor": "Стати<br>експонентом",
         "europe_text": "в Центральній та Східній Європі",
         "tickets": "Квитки",
-        "join_us": "Приєднуйтесь до нас"
+        "join_us": "Приєднуйтесь до нас",
+        "fair_plan":"План виставки"
     },
     "ro_RO": {
         "premier_edition": "Ediție de premieră",
@@ -167,7 +176,8 @@
         "become_exhibitor": "Devino<br>expozent",
         "europe_text": "în Europa Centrală și de Est",
         "tickets": "Bilete",
-        "join_us": "Alătură-te nouă"
+        "join_us": "Alătură-te nouă",
+        "fair_plan":"Planul Târgului"
     },
     "et": {
         "premier_edition": "Esimene väljaanne",
@@ -184,7 +194,8 @@
         "become_exhibitor": "Saa<br>eksponeerijaks",
         "europe_text": "Kesk- ja Ida-Euroopas",
         "tickets": "Piletid",
-        "join_us": "Liitu meiega"
+        "join_us": "Liitu meiega",
+        "fair_plan":"Messi plaan"
     },
     "hu_HU": {
         "premier_edition": "Premier kiadás",
@@ -201,7 +212,8 @@
         "become_exhibitor": "Legyen<br>kiállító",
         "europe_text": "Közép- és Kelet-Európában",
         "tickets": "Jegyek",
-        "join_us": "Csatlakozzon hozzánk"
+        "join_us": "Csatlakozzon hozzánk",
+        "fair_plan":"Vásárterv"
     },
     "fr_FR": {
         "premier_edition": "Édition Premier",
@@ -218,7 +230,8 @@
         "become_exhibitor": "Devenez<br>exposant",
         "europe_text": "en Europe centrale et orientale",
         "tickets": "Billets",
-        "join_us": "Rejoignez-nous"
+        "join_us": "Rejoignez-nous",
+        "fair_plan":"Plan du salon"
     },
     "es_ES": {
         "premier_edition": "Edición Premier",
@@ -235,7 +248,8 @@
         "become_exhibitor": "Conviértete en<br>expositor",
         "europe_text": "en Europa Central y del Este",
         "tickets": "Boletos",
-        "join_us": "Únete a nosotros"
+        "join_us": "Únete a nosotros",
+        "fair_plan":"Plan de la feria"
     },
     "nl_NL": {
         "premier_edition": "Premier editie",
@@ -252,6 +266,7 @@
         "become_exhibitor": "Word<br>een exposant",
         "europe_text": "in Centraal- en Oost-Europa",
         "tickets": "Tickets",
-        "join_us": "Doe met ons mee"
+        "join_us": "Doe met ons mee",
+        "fair_plan":"Beursplan"
     }
 }
