@@ -59,6 +59,7 @@ class PWE_Elements_Data {
         'Step2',
         'Forms',
         'Layout',
+        'Tickets_Page',
 
         'Side_Events',
         'Conference_Gallery',
@@ -97,7 +98,7 @@ class PWE_Elements_Data {
             ['class' => 'Logotypes',        'order' => ['gr1' => 6,   'gr2' => 0,   'b2c' => 0,   'b2c-new' => 0,   'week' => 0],   'params' => ['slug' => 'patrons-partners-pwe']],
             ['class' => 'Halls',            'order' => ['gr1' => 11,  'gr2' => 10,  'b2c' => 11,  'b2c-new' => 8,   'week' => 2.2]],
             ['class' => 'Other_Events',     'order' => ['gr1' => 12,  'gr2' => 11,  'b2c' => 12,  'b2c-new' => 0,   'week' => 0]],
-            ['class' => 'Profiles',         'order' => ['gr1' => 10,  'gr2' => 9,   'b2c' => 13,  'b2c-new' => 0,   'week' => 0]],
+            ['class' => 'Profiles',         'order' => ['gr1' => 10,  'gr2' => 9,   'b2c' => 13,  'b2c-new' => 9,   'week' => 0]],
             ['class' => 'Posts',            'order' => ['gr1' => 14,  'gr2' => 13,  'b2c' => 14,  'b2c-new' => 9,   'week' => 0]],
             ['class' => 'Logotypes',        'order' => ['gr1' => 13,  'gr2' => 0,   'b2c' => 0,   'b2c-new' => 0,   'week' => 0],   'params' => ['slug' => 'europe-event']],
             ['class' => 'Medals',           'order' => ['gr1' => 15,  'gr2' => 15,  'b2c' => 15,  'b2c-new' => 0,   'week' => 0]],
@@ -186,6 +187,10 @@ class PWE_Elements_Data {
         ],
         'posts' => [
             ['class' => 'Post_Template'],
+        ],
+        'tickets-page' => [
+            ['class' => 'Tickets_Page'],
+            ['class' => 'Footer'],
         ],
     ];
 
