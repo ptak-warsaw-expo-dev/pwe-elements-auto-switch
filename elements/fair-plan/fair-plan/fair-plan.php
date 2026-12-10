@@ -120,7 +120,7 @@ class Fair_Plan {
                     'compare' => '=',
                 ],
             ],
-        ]); 
+        ]);
 
         if (!empty($posts)) {
             return $posts[0];
@@ -539,9 +539,43 @@ class Fair_Plan {
             }
 
             $uri = trim(
-                parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH),
+                (string) parse_url($_SERVER['REQUEST_URI'] ?? '', PHP_URL_PATH),
                 '/'
             );
+
+            /*
+            * Język strony:
+            * 1. slug w adresie (fair-plan = en, plan-targow = pl)
+            * 2. WPML
+            * 3. domyślnie pl
+            */
+            if (preg_match('~(^|/)fair-plan(-\d{4})?/?$~', $uri)) {
+                $current_lang = 'en';
+            } elseif (preg_match('~(^|/)plan-targow(-\d{4})?/?$~', $uri)) {
+                $current_lang = 'pl';
+            } else {
+                $current_lang = apply_filters('wpml_current_language', null);
+
+                if (empty($current_lang)) {
+                    $current_lang = 'pl';
+                }
+            }
+
+            $current_lang = strtolower($current_lang);
+
+            // Plik pasuje, gdy jest w języku strony albo ma język 'all'
+            $lang_matches = function ($file) use ($current_lang) {
+                $file_lang = strtolower($file->language ?? '');
+
+                return $file_lang === $current_lang || $file_lang === 'all';
+            };
+
+            // Czy plik jest aktywnym planem targów w języku strony
+            $is_active_plan = function ($file) use ($lang_matches) {
+                return ($file->category_slug ?? '') === 'trade-fair-plan'
+                    && ($file->is_active ?? '') == '1'
+                    && $lang_matches($file);
+            };
 
             // Domyślnie brak roku
             $selected_year = null;
@@ -556,14 +590,11 @@ class Fair_Plan {
             ) {
                 $selected_year = (int) $matches[1];
             } else {
-                // Aktualna strona - wybierz najnowszy rok
+                // Aktualna strona - wybierz najnowszy rok w danym języku
                 $years = [];
 
                 foreach ($files as $file) {
-                    if (
-                        ($file->category_slug ?? '') === 'trade-fair-plan'
-                        && ($file->is_active ?? '') == '1'
-                    ) {
+                    if ($is_active_plan($file) && (int) ($file->year ?? 0) > 0) {
                         $years[] = (int) $file->year;
                     }
                 }
@@ -574,13 +605,12 @@ class Fair_Plan {
             }
 
             $plan_imgs = [];
-            $plan_pdf = '';
+            $plan_pdf  = '';
 
             foreach ($files as $file) {
                 if (
-                    ($file->category_slug ?? '') !== 'trade-fair-plan'
+                    !$is_active_plan($file)
                     || (int) ($file->year ?? 0) !== $selected_year
-                    || ($file->is_active ?? '') != '1'
                 ) {
                     continue;
                 }
@@ -602,13 +632,16 @@ class Fair_Plan {
                 if (
                     !empty($file->file_type)
                     && strtolower($file->file_type) === 'pdf'
+                    && !empty($file->file_path)
                 ) {
                     $plan_pdf = $build_file_url($file->file_path);
                 }
             }
 
-            $plan_imgs = array_filter(
-                array_unique($plan_imgs)
+            $plan_imgs = array_values(
+                array_filter(
+                    array_unique($plan_imgs)
+                )
             );
 
             /* <-------------> General code end <-------------> */

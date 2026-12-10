@@ -3,13 +3,15 @@
     flex-direction: column;
     gap: 36px;
 }
+
 .pwe-fair-plan__download {
     display: flex;
     align-items: center;
     justify-content: center;
 }
+
 .pwe-fair-plan__btn {
-    color: #ffffff !important;
+    color: #fff !important;
     background-color: #303133 !important;
     border-color: #303133 !important;
     font-size: 12px;
@@ -21,11 +23,58 @@
     letter-spacing: .1em;
     transition: .3s ease !important;
 }
+
 .pwe-fair-plan__btn:hover {
-    color: #ffffff !important;
+    color: #fff !important;
     background-color: #232426 !important;
     border-color: #232426 !important;
 }
+
+.pwe-fair-plan__gallery {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    width: 100%;
+}
+
+.pwe-fair-plan__item {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    min-width: 0;
+}
+
+.pwe-fair-plan .pwe-fair-plan__zoom {
+    appearance: none;
+    display: block;
+    width: auto;
+    max-width: 100%;
+    min-width: 0;
+    padding: 0 !important;
+    margin: 0 auto !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    line-height: 0;
+    cursor: zoom-in;
+}
+
+.pwe-fair-plan .pwe-fair-plan__zoom img {
+    display: block;
+    float: none;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+.pwe-fair-plan .pwe-fair-plan__zoom:focus-visible {
+    outline: 3px solid #2878d7;
+    outline-offset: 5px;
+}
+
 .pwe-fair-plan__no-img {
     background-image: url(/doc/background.webp);
     height: 550px;
@@ -37,4 +86,162 @@
     color: white;
     font-size: 30px;
     font-weight: 600;
+}
+
+/* Podgląd zdjęć */
+html.pwe-fair-plan-lightbox-open,
+html.pwe-fair-plan-lightbox-open body {
+    overflow: hidden !important;
+}
+
+.pwe-fair-plan-lightbox {
+    box-sizing: border-box;
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    max-width: none;
+    max-height: none;
+    margin: 0;
+    padding: 64px 80px;
+    border: 0;
+    border-radius: 0;
+    background: rgba(10, 12, 16, .94);
+    color: #fff;
+    overflow: hidden;
+    overscroll-behavior: contain;
+}
+
+.pwe-fair-plan-lightbox:not([open]) {
+    display: none !important;
+}
+
+.pwe-fair-plan-lightbox[open] {
+    display: grid;
+    place-items: center;
+}
+
+.pwe-fair-plan-lightbox::backdrop {
+    background: transparent;
+}
+
+.pwe-fair-plan-lightbox .pwe-fair-plan-lightbox__stage {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    min-height: 0;
+}
+
+.pwe-fair-plan-lightbox .pwe-fair-plan-lightbox__image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    max-height: 100%;
+    margin: 0;
+    object-fit: contain;
+    object-position: center;
+    border: 0;
+    box-shadow: none;
+}
+
+.pwe-fair-plan-lightbox .pwe-fair-plan-lightbox__control {
+    appearance: none;
+    position: absolute;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    width: 48px;
+    height: 48px;
+    min-width: 0;
+    margin: 0 !important;
+    padding-bottom: 5px !important;
+    border: 1px solid rgba(255, 255, 255, .35) !important;
+    border-radius: 50% !important;
+    background: rgba(255, 255, 255, .12) !important;
+    color: #fff !important;
+    box-shadow: none !important;
+    font: 38px/1 Arial, sans-serif !important;
+    text-transform: none;
+    cursor: pointer;
+}
+
+.pwe-fair-plan-lightbox .pwe-fair-plan-lightbox__control:hover {
+    background: rgba(255, 255, 255, .25) !important;
+}
+
+.pwe-fair-plan-lightbox .pwe-fair-plan-lightbox__control:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 4px;
+}
+
+.pwe-fair-plan-lightbox__close {
+    top: 12px;
+    right: 16px;
+    padding: 8px !important;
+}
+
+.pwe-fair-plan-lightbox__prev {
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.pwe-fair-plan-lightbox__next {
+    right: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.pwe-fair-plan-lightbox .pwe-fair-plan-lightbox__counter {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #fff;
+    font: 16px/1.5 Arial, sans-serif;
+}
+
+.pwe-fair-plan-lightbox .pwe-fair-plan-lightbox__status {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: calc(100% - 120px);
+    margin: 0;
+    color: #fff;
+    font: 16px/1.5 Arial, sans-serif;
+    text-align: center;
+    pointer-events: none;
+}
+
+.pwe-fair-plan-lightbox [hidden] {
+    display: none !important;
+}
+
+@media (max-width: 600px) {
+    .pwe-fair-plan-lightbox {
+        padding: 68px 12px 78px;
+    }
+
+    .pwe-fair-plan-lightbox__prev,
+    .pwe-fair-plan-lightbox__next {
+        top: auto;
+        bottom: 14px;
+        transform: none;
+    }
+
+    .pwe-fair-plan-lightbox .pwe-fair-plan-lightbox__counter {
+        bottom: 25px;
+    }
+
+    .pwe-fair-plan-lightbox .pwe-fair-plan-lightbox__status {
+        width: calc(100% - 40px);
+    }
 }
