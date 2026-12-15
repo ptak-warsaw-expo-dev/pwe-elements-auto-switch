@@ -11,11 +11,8 @@ $quote_text = is_string($quote['text'] ?? null) ? trim($quote['text']) : '';
 $quote_author = is_string($quote['author'] ?? null) ? trim($quote['author']) : '';
 $sections = is_array($news['sections'] ?? null) ? $news['sections'] : [];
 $closing = is_array($news['closing'] ?? null) ? $news['closing'] : [];
-// Background lives on the fair's own domain (fair_url).
-$fair_url = is_string($news['fair_url'] ?? null) ? trim(explode(',', $news['fair_url'])[0]) : '';
-if ($fair_url !== '' && !preg_match('~^https?://~i', $fair_url)) $fair_url = 'https://' . $fair_url;
-$fair_host = $fair_url !== '' ? wp_parse_url($fair_url, PHP_URL_HOST) : '';
-$background_url = ($fair_host ? (wp_parse_url($fair_url, PHP_URL_SCHEME) ?: 'https') . '://' . $fair_host : '') . '/doc/background.webp';
+// Background is taken from the current site.
+$background_url = home_url('/doc/background.webp');
 
 // Media outlets: {name, url?, logo?} or plain strings.
 $media = array_filter(is_array($news['media'] ?? null) ? $news['media'] : [], static function ($outlet) {
