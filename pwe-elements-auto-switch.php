@@ -3,7 +3,7 @@
  * Plugin Name: PWE Elements AutoSwitch
  * Plugin URI: https://github.com/ptak-warsaw-expo-dev/pwe-elements-auto-switch
  * Description: Elements that dynamically adapt to groups.
- * Version: 2.1.5
+ * Version: 2.1.6
  * Author: Anton Melnychuk
  * Co-author: Piotr Krupniewski, Marek Rumianek, Jakub Choła
  * Author URI: https://github.com/antonmelnychuk1
@@ -67,6 +67,11 @@ $pwe_system_path = trailingslashit(WP_PLUGIN_DIR) . 'pwe-system/';
 require_once PWE_PLUGIN_PATH . 'includes/class-groups.php';
 require_once PWE_PLUGIN_PATH . 'includes/class-elements-data.php';
 require_once PWE_PLUGIN_PATH . 'includes/class-elements.php';
+
+// Optional news data editor; remove this block to disable it.
+if (is_admin() && is_file(PWE_PLUGIN_PATH . 'elements/posts/post-template/admin-news-data.php')) {
+    require_once PWE_PLUGIN_PATH . 'elements/posts/post-template/admin-news-data.php';
+}
 require_once PWE_PLUGIN_PATH . 'includes/class-landing.php';
 
 // 1. FUNCTIONS

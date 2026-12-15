@@ -1,11 +1,70 @@
 <?php
 
-$name        = PWE_Functions::lang_pl() ? do_shortcode('[trade_fair_name]')      : do_shortcode('[trade_fair_name_eng]');
-$description = PWE_Functions::lang_pl() ? do_shortcode('[trade_fair_desc]')      : do_shortcode('[trade_fair_desc_eng]');
-$url         = 'https://' . do_shortcode('[trade_fair_domainadress]') . (PWE_Functions::lang_pl() ? '' : '/en/');
-$offerName   = PWE_Functions::lang_pl() ? 'Rejestracja' : 'Registration';
-$offerUrl    = $url . (PWE_Functions::lang_pl() ? '/rejestracja/' : 'registration/');
-        
+$name = shortcode_exists('fair_meta_title')
+    ? do_shortcode('[fair_meta_title]')
+    : '';
+
+if (trim($name) === '') {
+    $name = PWE_Functions::lang_pl()
+        ? do_shortcode('[trade_fair_name]')
+        : do_shortcode('[trade_fair_name_eng]');
+}
+
+$name = trim(wp_strip_all_tags($name));
+$name = preg_replace(
+    '/\s+[-–—]\s+(?:\d{1,2}(?:\.\d{1,2}(?:\.\d{4})?)?[-–—])?\d{1,2}\.\d{1,2}\.\d{4}$/u',
+    '',
+    $name
+);
+
+$description = shortcode_exists('fair_meta_desc')
+    ? do_shortcode('[fair_meta_desc]')
+    : '';
+
+if (trim($description) === '') {
+    $description = PWE_Functions::lang_pl()
+        ? do_shortcode('[trade_fair_desc]')
+        : do_shortcode('[trade_fair_desc_eng]');
+}
+
+$description = trim(wp_strip_all_tags($description));
+// Schema multilingual URLs
+$lang = strtolower((string) PWE_Functions::lang());
+
+$domain = rtrim(do_shortcode('[trade_fair_domainadress]'), '/');
+$url = 'https://' . $domain . ($lang === 'pl' ? '/' : '/' . $lang . '/');
+
+// Load website translations
+$translation_file = WP_PLUGIN_DIR . '/pwe-elements-auto-switch/assets/website-translation.json';
+$translations = is_readable($translation_file)
+    ? json_decode(file_get_contents($translation_file), true)
+    : [];
+
+$registration = $translations['rejestracja'][$lang]
+    ?? $translations['rejestracja'][$lang === 'pl' ? 'pl' : 'en']
+    ?? [];
+
+$offerName = $registration['label']
+    ?? ($lang === 'pl' ? 'Rejestracja' : 'Registration');
+
+$offerPath = $registration['url']
+    ?? ($lang === 'pl' ? '/rejestracja/' : '/registration/');
+
+$offerUrl = $url . ltrim($offerPath, '/');
+
+// Schema dates - ISO 8601
+$startDate = trim(do_shortcode('[trade_fair_datetotimer]'));
+$endDate   = trim(do_shortcode('[trade_fair_enddata]'));
+
+$startTimestamp = $startDate !== '' ? strtotime($startDate) : false;
+$endTimestamp   = $endDate !== '' ? strtotime($endDate) : false;
+
+$schemaDates = '';
+
+if ($startTimestamp !== false && $endTimestamp !== false && $endTimestamp >= $startTimestamp) {
+    $schemaDates = '"startDate": "' . date('Y-m-d\TH:i:s', $startTimestamp) . '",' . "\n    " . '"endDate": "' . date('Y-m-d\TH:i:s', $endTimestamp) . '",';
+}
+
 $output .= '
 <script>
 document.addEventListener("DOMContentLoaded", function() {
@@ -245,8 +304,7 @@ $output .= '
     "url": "'. $url .'",
     "description": "'. $description .'",
     "image": "https://'. do_shortcode('[trade_fair_domainadress]') .'/doc/kafelek.jpg",
-    "startDate": "'. do_shortcode('[trade_fair_datetotimer]') .'",
-    "endDate": "'. do_shortcode('[trade_fair_enddata]') .'",
+    '. $schemaDates .'
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
     "isAccessibleForFree": true,

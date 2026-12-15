@@ -402,7 +402,7 @@ if (!function_exists('generateFooterNavEl')) {
             'linkedin' => do_shortcode('[pwe_linkedin]'),
             'youtube' => do_shortcode('[pwe_youtube]')
         ];
-
+        
         $output .= '
         <div class="pwe-footer__bottom pwe-footer__row">
             <div class="pwe-footer__bottom-wrapper">';
@@ -417,8 +417,8 @@ if (!function_exists('generateFooterNavEl')) {
 
                                 $output .= '
                                 <li class="pwe-footer__social-item-link social-icon '. esc_attr($key) .'">
-                                    <a href="'. esc_url($url) .'" target="_blank">
-                                        <i class="fa fa-'. esc_attr($key) .'"></i>
+                                    <a href="'. esc_url($url) .'" target="_blank" aria-label="Visit our '. esc_attr($key) .' profile">
+                                        <i class="fa fa-'. esc_attr($key) .'" aria-hidden="true"></i>
                                     </a>
                                 </li>';
                             }
