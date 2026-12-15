@@ -469,3 +469,90 @@
 .pwe-post-preview__additional > .pwe-post-preview__description + .pwe-post-preview__description {
     margin-top: 1em;
 }
+
+/* Keep the title beside a compact, single row of partner logos. */
+.pwe-post-preview .pwe-post-preview__partner-group:has(.pwe-post-preview__partner-logo) {
+    grid-template-columns: minmax(140px, .22fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 24px;
+    padding: 24px 28px;
+}
+
+.pwe-post-preview .pwe-post-preview__partner-group:has(.pwe-post-preview__partner-logo):not(:has(h3)) {
+    grid-template-columns: minmax(0, 1fr);
+}
+
+.pwe-post-preview .pwe-post-preview__partner-group:has(.pwe-post-preview__partner-logo) ul {
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 16px;
+    width: 100%;
+    overflow-x: auto;
+}
+
+.pwe-post-preview .pwe-post-preview__partner-group li.pwe-post-preview__partner-logo {
+    display: flex;
+    flex: 1 0 64px;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    min-width: 64px;
+    max-width: 120px;
+    height: 80px;
+    padding: 4px;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+}
+
+.pwe-post-preview .pwe-post-preview__partner-logo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+@media (max-width: 600px) {
+    .pwe-post-preview .pwe-post-preview__partner-group:has(.pwe-post-preview__partner-logo) {
+        grid-template-columns: minmax(90px, .3fr) minmax(0, 1fr);
+        gap: 12px;
+        padding: 16px;
+    }
+
+    .pwe-post-preview .pwe-post-preview__partner-group:has(.pwe-post-preview__partner-logo) h3 {
+        padding-left: 10px;
+        font-size: 14px;
+    }
+
+    .pwe-post-preview .pwe-post-preview__partner-group:has(.pwe-post-preview__partner-logo) ul {
+        gap: 10px;
+    }
+}
+
+.pwe-post-preview .pwe-post-preview__partner-content,
+.pwe-post-preview .pwe-post-preview__partner-slider {
+    width: 100%;
+    min-width: 0;
+}
+
+.pwe-post-preview .pwe-post-preview__partner-slider {
+    overflow: hidden;
+}
+
+.pwe-post-preview .pwe-post-preview__partner-slider ul.swiper-wrapper {
+    gap: 0;
+    overflow: visible;
+    transition-timing-function: linear;
+}
+
+.pwe-post-preview .pwe-post-preview__partner-slider li.swiper-slide {
+    flex: 0 0 auto;
+    min-width: 0;
+    max-width: none;
+}
+
+.pwe-post-preview .pwe-post-preview__partner-content > ul {
+    margin-top: 16px;
+    flex-wrap: wrap;
+}

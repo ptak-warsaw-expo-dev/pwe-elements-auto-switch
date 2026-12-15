@@ -10,8 +10,10 @@ class Post_Template {
                 'summary' => plugin_dir_path(__FILE__) . 'presets/summary/preset.php',
                 'preview' => plugin_dir_path(__FILE__) . 'presets/preview/preset.php',
                 'medal-ceremony' => plugin_dir_path(__FILE__) . 'presets/medal-ceremony/preset.php',
+                'say-about-us' => plugin_dir_path(__FILE__) . 'presets/say-about-us/preset.php',
+                'custom' => plugin_dir_path(__FILE__) . 'presets/custom/preset.php',
             ],
-            'templates' => ['summary', 'preview', 'medal-ceremony'],
+            'templates' => ['summary', 'preview', 'medal-ceremony', 'say-about-us', 'custom'],
         ];
     }
 

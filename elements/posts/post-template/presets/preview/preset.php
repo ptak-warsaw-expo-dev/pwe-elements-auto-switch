@@ -34,7 +34,10 @@ foreach ($partners as $index => $partner) {
     $partners[$index]['names'] = array_filter(is_array($partner['names'] ?? null) ? $partner['names'] : [], static function ($name) {
         return is_string($name) && trim($name) !== '';
     });
-    if (empty($partners[$index]['names'])) unset($partners[$index]);
+    $partners[$index]['logotypes'] = array_filter(is_array($partner['logotypes'] ?? null) ? $partner['logotypes'] : [], static function ($logo) {
+        return is_array($logo) && is_string($logo['url'] ?? null) && esc_url($logo['url']) !== '';
+    });
+    if (empty($partners[$index]['names']) && empty($partners[$index]['logotypes'])) unset($partners[$index]);
 }
 foreach ($program_items as $index => $item) {
     if (!is_array($item)) { unset($program_items[$index]); continue; }
@@ -103,6 +106,10 @@ if (!empty($partners)) {
                 <div class="pwe-post-preview__partner-group">
                     ' . (!empty($partner['title']) ? '<h3>' . esc_html($partner['title']) . '</h3>' : '') . '
                     <ul>';
+        foreach ($partner['logotypes'] as $logo) {
+            $logo_alt = is_string($logo['alt'] ?? null) ? $logo['alt'] : ($partner['title'] ?? '');
+            $output .= '<li class="pwe-post-preview__partner-logo"><img src="' . esc_url($logo['url']) . '" alt="' . esc_attr($logo_alt) . '" loading="lazy" decoding="async"></li>';
+        }
         foreach ($partner['names'] as $name) $output .= '<li>' . esc_html($name) . '</li>';
         $output .= '</ul></div>';
     }
