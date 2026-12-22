@@ -8,6 +8,7 @@
     "buy_ticket": "Kup bilet",
     "registration": "Zarejestruj się",
     "visitors": "Odwiedzający",
+    "visitors_poland_abroad": "Odwiedzający z Polski i zagranicy",
     "visitors_abroad": "W tym z zagranicy",
     "exhibitors": "Wystawcy",
     "area": "Powierzchni wystawienniczej"
@@ -21,6 +22,7 @@
     "buy_ticket": "Buy a ticket",
     "registration": "Registration",
     "visitors": "Visitors",
+    "visitors_poland_abroad": "Visitors from Poland and abroad",
     "visitors_abroad": "Including from abroad",
     "exhibitors": "Exhibitors",
     "area": "Exhibition space"
@@ -34,6 +36,7 @@
     "buy_ticket": "Koupit vstupenku",
     "registration": "Registrace",
     "visitors": "Návštěvníci",
+    "visitors_poland_abroad": "Návštěvníci z Polska a ze zahraničí",
     "visitors_abroad": "Včetně ze zahraničí",
     "exhibitors": "Vystavovatelé",
     "area": "Výstavní plocha"
@@ -47,6 +50,7 @@
     "buy_ticket": "Ticket kaufen",
     "registration": "Anmeldung",
     "visitors": "Besucher",
+    "visitors_poland_abroad": "Besucher aus Polen und dem Ausland",
     "visitors_abroad": "Darunter aus dem Ausland",
     "exhibitors": "Aussteller",
     "area": "Ausstellungsfläche"
@@ -60,6 +64,7 @@
     "buy_ticket": "Acquista un biglietto",
     "registration": "Registrazione",
     "visitors": "Visitatori",
+    "visitors_poland_abroad": "Visitatori dalla Polonia e dall'estero",
     "visitors_abroad": "Inclusi dall'estero",
     "exhibitors": "Espositori",
     "area": "Spazio espositivo"
@@ -73,6 +78,7 @@
     "buy_ticket": "Pirkti bilietą",
     "registration": "Registracija",
     "visitors": "Lankytojai",
+    "visitors_poland_abroad": "Lankytojai iš Lenkijos ir užsienio",
     "visitors_abroad": "Įskaitant iš užsienio",
     "exhibitors": "Eksponentai",
     "area": "Parodų plotas"
@@ -86,6 +92,7 @@
     "buy_ticket": "Pirkt biļeti",
     "registration": "Reģistrācija",
     "visitors": "Apmeklētāji",
+    "visitors_poland_abroad": "Apmeklētāji no Polijas un ārzemēm",
     "visitors_abroad": "Tostarp no ārzemēm",
     "exhibitors": "Izstādes dalībnieki",
     "area": "Izstāžu platība"
@@ -99,6 +106,7 @@
     "buy_ticket": "Kúpiť vstupenku",
     "registration": "Registrácia",
     "visitors": "Návštevníci",
+    "visitors_poland_abroad": "Návštevníci z Polska a zo zahraničia",
     "visitors_abroad": "Vrátane zo zahraničia",
     "exhibitors": "Vystavovatelia",
     "area": "Výstavná plocha"
@@ -112,6 +120,7 @@
     "buy_ticket": "Купити квиток",
     "registration": "Реєстрація",
     "visitors": "Відвідувачі",
+    "visitors_poland_abroad": "Відвідувачі з Польщі та з-за кордону",
     "visitors_abroad": "Зокрема з-за кордону",
     "exhibitors": "Експоненти",
     "area": "Виставкова площа"
@@ -125,6 +134,7 @@
     "buy_ticket": "Cumpără un bilet",
     "registration": "Înregistrare",
     "visitors": "Vizitatori",
+    "visitors_poland_abroad": "Vizitatori din Polonia și din străinătate",
     "visitors_abroad": "Inclusiv din străinătate",
     "exhibitors": "Expozanți",
     "area": "Spațiu de expoziție"
@@ -138,6 +148,7 @@
     "buy_ticket": "Osta pilet",
     "registration": "Registreerimine",
     "visitors": "Külastajad",
+    "visitors_poland_abroad": "Külastajad Poolast ja välismaalt",
     "visitors_abroad": "Ka välismaalt",
     "exhibitors": "Eksponaendid",
     "area": "Näitusepind"
@@ -151,6 +162,7 @@
     "buy_ticket": "Jegy vásárlása",
     "registration": "Regisztráció",
     "visitors": "Látogatók",
+    "visitors_poland_abroad": "Látogatók Lengyelországból és külföldről",
     "visitors_abroad": "Külföldről is",
     "exhibitors": "Kiállítók",
     "area": "Kiállítási terület"
@@ -164,6 +176,7 @@
     "buy_ticket": "Acheter un billet",
     "registration": "Inscription",
     "visitors": "Visiteurs",
+    "visitors_poland_abroad": "Visiteurs de Pologne et de l'étranger",
     "visitors_abroad": "Y compris de l'étranger",
     "exhibitors": "Exposants",
     "area": "Espace d'exposition"
@@ -177,6 +190,7 @@
     "buy_ticket": "Comprar un boleto",
     "registration": "Registro",
     "visitors": "Visitantes",
+    "visitors_poland_abroad": "Visitantes de Polonia y del extranjero",
     "visitors_abroad": "Incluyendo del extranjero",
     "exhibitors": "Expositores",
     "area": "Espacio de exposición"
@@ -190,6 +204,7 @@
     "buy_ticket": "Koop een ticket",
     "registration": "Registratie",
     "visitors": "Bezoekers",
+    "visitors_poland_abroad": "Bezoekers uit Polen en uit het buitenland",
     "visitors_abroad": "Inclusief uit het buitenland",
     "exhibitors": "Exposanten",
     "area": "Tentoonstellingsruimte"

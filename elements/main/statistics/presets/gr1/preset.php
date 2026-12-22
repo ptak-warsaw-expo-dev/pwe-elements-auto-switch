@@ -1,8 +1,26 @@
 <?php
-            
+
+$is_first = ($edition === "1");
+
+$visitors_html = $is_first
+    ? '<div class="pwe-statistics__tile-visitors">
+           <span class="pwe-statistics__tile-number" data-target="' . do_shortcode('[pwe_visitors]') . '">0</span>
+           <span class="pwe-statistics__tile-number-desc">' . PWE_Functions::multi_translation("visitors_poland_abroad") . '</span>
+       </div>'
+    : '<div class="pwe-statistics__tile-visitors">
+           <span class="pwe-statistics__tile-number" data-target="' . do_shortcode('[pwe_visitors]') . '">0</span>
+           <span class="pwe-statistics__tile-number-desc">' . PWE_Functions::multi_translation("visitors") . '</span>
+       </div>
+       <hr class="pwe-statistics__tile-divider">
+       <div class="pwe-statistics__tile-visitors-abroad">
+           <span class="pwe-statistics__tile-number" data-target="' . do_shortcode('[pwe_visitors_foreign]') . '">0</span>
+           <span class="pwe-statistics__tile-number-desc">' . PWE_Functions::multi_translation("visitors_abroad") . '</span>
+           <span class="pwe-statistics__tile-percent" data-target="' . $visitors_percent . '" data-suffix=" %">0</span>
+       </div>';
+
 $output = '
 <div id="pweStatistics" class="pwe-statistics">
-    <div class="pwe-statistics__wrapper">
+    <div class="pwe-statistics__wrapper' . ($is_first ? ' pwe-statistics--estimates' : '') . '">
         <div class="pwe-statistics__main-tile pwe-statistics__border">
             <h4 class="pwe-main-title">'. ($edition === "1" ? PWE_Functions::multi_translation("estimates") : PWE_Functions::multi_translation("statistics")) .'</h4>
             <div class="pwe-statistics__main-text">
@@ -14,16 +32,7 @@ $output = '
         <div class="pwe-statistics__tiles">
             <div class="pwe-statistics__tiles-visitors pwe-statistics__border">
                 <div class="pwe-statistics__tile-text">
-                    <div class="pwe-statistics__tile-visitors">
-                        <span class="pwe-statistics__tile-number" data-target="' . do_shortcode('[pwe_visitors]') . '">0</span>
-                        <span class="pwe-statistics__tile-number-desc">'. PWE_Functions::multi_translation("visitors") .'</span>
-                    </div>
-                    <hr class="pwe-statistics__tile-divider">
-                    <div class="pwe-statistics__tile-visitors-abroad">
-                        <span class="pwe-statistics__tile-number" data-target="' . do_shortcode('[pwe_visitors_foreign]') . '">0</span>
-                        <span class="pwe-statistics__tile-number-desc">'. PWE_Functions::multi_translation("visitors_abroad") .'</span>
-                        <span class="pwe-statistics__tile-percent" data-target="' . $visitors_percent . '" data-suffix=" %">0</span>
-                    </div>
+                    '. $visitors_html .'
                 </div>
                 <div class="pwe-statistics__icon-box">
                     <svg class="pwe-statistics__icon pwe-statistics__icon-exhibitor" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="#FFFFFF">

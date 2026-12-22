@@ -141,3 +141,20 @@
         font-size: 16px;
     }
 }
+
+.pwe-statistics--estimates .pwe-statistics__tiles {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.pwe-statistics--estimates .pwe-statistics__tiles-visitors,
+.pwe-statistics--estimates .pwe-statistics__tiles-other,
+.pwe-statistics--estimates .pwe-statistics__tiles-other > div {
+    flex: 1;
+    width: 100%;
+}
+.pwe-statistics--estimates .pwe-statistics__tiles-other {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
