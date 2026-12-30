@@ -1,7 +1,7 @@
 <?php
 
 $secret = SECURE_AUTH_KEY;
-$file_url = plugin_dir_url(__FILE__) . 'assets/add_entry.php';
+$file_url = plugin_dir_url(__FILE__) . 'add_entry.php';
 
 $contacts = [
     "gr3" => [
@@ -80,6 +80,18 @@ foreach ($pwe_callcenter_data as $item) {
 }
 
 $senders_json = json_encode($senders, JSON_UNESCAPED_UNICODE);
+
+$additional_domains = [
+    'selfstorageexpopoland.com',
+    'futurecityexpo.pl',
+    'targiszkolkarskie.com',
+    'urbangreentechexpo.com',
+    'dualuseexpo.com'
+];
+
+if (in_array($current_domain, $additional_domains, true)) {
+    $contacts[$current_group][] = 'Potencjalny wystawca - oferta';
+}
 
 $channels = isset($contacts[$current_group]) ? $contacts[$current_group] : [];
 $channels_json = json_encode($channels);
