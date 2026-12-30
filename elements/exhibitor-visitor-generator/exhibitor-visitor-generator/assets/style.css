@@ -176,7 +176,7 @@
 }
 @media (max-width: 960px) {
     .pwe-exhibitor-generator__wrapper {
-        flex-direction: column;
+        flex-direction: column-reverse;
         min-height: 0;
     }
     .pwe-exhibitor-generator__column--badge {
@@ -187,7 +187,6 @@
     }
     .pwe-exhibitor-generator__column--form {
         width: 100%;
-        border-radius: 20px;
     }
     #pweExhibitorGenerator input[type="text"], #pweExhibitorGenerator input[type="email"] {
         font-size: 14px;

@@ -38,6 +38,13 @@ class Exhibitor_Visitor_Generator {
         // Assets per group
         PWE_Functions::assets_per_group($element_slug, $group, $element_type);
 
+        wp_enqueue_style(
+            'pwe-exhibitor-visitor-generator-badge',
+            plugin_dir_url(__FILE__) . 'assets/badge/badge.css',
+            ['pwe-exhibitor-visitor-generator-style'],
+            filemtime(__DIR__ . '/assets/badge/badge.css')
+        );
+
         $preset_file = self::get_data()['presets'][$group] ?? null;
         if ($preset_file && file_exists($preset_file)) {
 
@@ -94,6 +101,10 @@ class Exhibitor_Visitor_Generator {
             } else {
                 $email = do_shortcode('[trade_fair_contact]');
             }
+
+            $phone_number = do_shortcode('[trade_fair_contact_service_phone]');
+
+            $pwe_badge_html = include __DIR__ . '/assets/badge/badge.php';
 
             /* <-------------> General code end <-------------> */
 

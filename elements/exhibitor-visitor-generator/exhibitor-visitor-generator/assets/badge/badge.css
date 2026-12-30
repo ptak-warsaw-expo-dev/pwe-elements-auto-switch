@@ -1,0 +1,364 @@
+#pweExhibitorGenerator .pwe-badge-preview :where(div, header, footer, section, h1, h2, p, address) {
+    padding: 0;
+    margin: 0;
+    border: 0;
+    min-height: 0;
+    max-height: none;
+    background-image: none;
+}
+
+#pweExhibitorGenerator .pwe-badge-preview :where(h1, h2, p, address, a, strong, span) {
+    font-family: Arial,Helvetica,sans-serif;
+    letter-spacing: normal;
+    text-transform: none;
+    text-shadow: none;
+}
+
+#pweExhibitorGenerator .pwe-badge-preview :where(h1, h2, p, address) {
+    font-style: normal;
+}
+
+#pweExhibitorGenerator .pwe-badge-preview {
+    width: 100%;
+    min-width: 0;
+    font-family: Arial,Helvetica,sans-serif;
+    color: #181a17;
+    line-height: normal;
+    text-align: left;
+}
+
+#pweExhibitorGenerator .pwe-badge-preview img {
+    max-width: 100%;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+#pweExhibitorGenerator .pwe-badge-preview svg {
+    max-width: none;
+}
+
+#pweExhibitorGenerator .pwe-badge-preview * {
+    box-sizing: border-box;
+}
+
+#pweExhibitorGenerator .pwe-badge-preview .pwe-badge-badge-mockup {
+    position: absolute;
+    isolation: isolate;
+    width: min(121%, 1000px) !important;
+    aspect-ratio: 1400 / 1861;
+    margin: auto;
+    container-type: inline-size;
+    top: 1px;
+    left: -41px;
+    transform: rotate(0deg);
+}
+
+#pweExhibitorGenerator .pwe-badge-preview .pwe-badge-badge {
+    position: absolute;
+    isolation: isolate;
+    left: 28.785714%;
+    top: 24.395486%;
+    width: 55.285714cqw;
+    height: 73.571429cqw;
+    margin: 0;
+    background: white;
+    container-type: inline-size;
+    overflow: hidden;
+    transform-origin: 0 0;
+    transform: matrix(.9715762274, .2312661499, -.2281553398, .9747572816, 0, 0);
+}
+
+#pweExhibitorGenerator .pwe-badge-preview .pwe-badge-badge-frame {
+    position: absolute;
+    z-index: 2;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100% !important;
+    pointer-events: none;
+    object-fit: fill;
+}
+
+#pweExhibitorGenerator .pwe-badge-preview .pwe-badge-header {
+    position: relative !important;
+    height: 46.51cqw;
+    background: url('/doc/background.webp') center / cover;
+    z-index: 0 !important;
+}
+
+#pweExhibitorGenerator .pwe-badge-preview .pwe-badge-event-logo {
+    position: absolute;
+    z-index: 1;
+    top: 8.5cqw;
+    left: 6.7cqw;
+    width: 39cqw;
+    height: 30cqw !important;
+    object-fit: contain;
+    object-position: left center;
+}
+
+#pweExhibitorGenerator .pwe-badge-preview .pwe-badge-vip-gold {
+    position: absolute;
+    z-index: 1;
+    top: 23.7cqw;
+    right: 6.5cqw;
+    margin: 0;
+    color: #b59667;
+    font-size: 6.1cqw;
+    line-height: 1;
+    font-weight: 900;
+    font-style: italic;
+    white-space: nowrap;
+}
+
+#pweExhibitorGenerator .pwe-badge-preview .pwe-badge-gold-tongue {
+    position: absolute !important;
+    z-index: 1 !important;
+    top: 31.78cqw !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 43.15cqw !important;
+    pointer-events: none;
+    display: block !important;
+    max-width: none !important;
+    max-height: none !important;
+    overflow: visible;
+    margin: 0 !important;
+    padding: 0 !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+#pweExhibitorGenerator .pwe-badge-preview .pwe-badge-sparkles {
+    position: absolute;
+    z-index: 2 !important;
+    inset: 0 0 auto;
+    width: 100% !important;
+    height: 74.93cqw !important;
+    pointer-events: none;
+    display: block !important;
+    max-width: none !important;
+    max-height: none !important;
+}
+
+#pweExhibitorGenerator .pwe-badge-preview .pwe-badge-identity {
+    position: relative !important;
+    z-index: 3 !important;
+    height: 28.42cqw;
+    padding: 1.8cqw 3.75cqw 2.2cqw;
+}
+
+#pweExhibitorGenerator .pwe-badge-preview h1 {
+    margin: 0 0 1.2cqw;
+    text-align: center;
+    font-size: 5.15cqw;
+    line-height: 1.2;
+    font-weight: 400;
+}
+
+#pweExhibitorGenerator .pwe-badge-preview h1 strong {
+    font-weight: 800;
+}
+
+#pweExhibitorGenerator .pwe-badge-preview .pwe-badge-company {
+    height: 17.7cqw;
+    border-radius: 4.2cqw;
+    background: rgba(71,65,49,.52);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 4.9cqw;
+    line-height: 1.2;
+}
+
+#pweExhibitorGenerator .pwe-badge-preview .pwe-badge-company strong {
+    font-weight: 700;
+}
+
+#pweExhibitorGenerator .pwe-badge-preview .pwe-badge-company span {
+    font-weight: 400;
+    margin-top: .5cqw;
+}
+
+#pweExhibitorGenerator .pwe-badge-preview .pwe-badge-benefits-title {
+    margin: .8cqw 0 1.7cqw;
+    text-align: center;
+    font-size: 2.5cqw;
+    line-height: 1.2;
+    font-weight: 800;
+}
+
+#pweExhibitorGenerator .pwe-badge-preview .pwe-badge-benefits-title span {
+    font-size: 2cqw;
+}
+
+#pweExhibitorGenerator .pwe-badge-preview .pwe-badge-benefits {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    padding: 0 4cqw;
+    gap: 2cqw;
+    text-align: center;
+    min-height: 18cqw;
+}
+
+#pweExhibitorGenerator .pwe-badge-preview .pwe-badge-benefit img {
+    display: block;
+    width: 10.2cqw;
+    height: 10.1cqw;
+    margin: 0 auto .3cqw;
+}
+
+#pweExhibitorGenerator .pwe-badge-preview .pwe-badge-benefit strong {
+    display: block;
+    white-space: normal;
+    line-height: 1.15;
+    font-size: 2.6cqw;
+    color: #111;
+}
+
+#pweExhibitorGenerator .pwe-badge-preview .pwe-badge-benefit span {
+    display: block;
+    white-space: normal;
+    line-height: 1.15;
+    font-size: 2.3cqw;
+    color: #111;
+    font-weight: 500;
+}
+
+#pweExhibitorGenerator .pwe-badge-preview .pwe-badge-footer {
+    position: relative;
+    height: 37.5cqw;
+    margin-top: 0cqw;
+}
+
+#pweExhibitorGenerator .pwe-badge-preview .pwe-badge-contact {
+    position: absolute;
+    top: 6.4cqw;
+    left: 3cqw;
+    width: 54cqw;
+    font-size: 3.2cqw;
+    line-height: 1.3;
+    text-align: center;
+    font-weight: 600;
+    color: #111;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: .5cqw;
+}
+
+#pweExhibitorGenerator .pwe-badge-preview .pwe-badge-phone-icon {
+    display: inline-block;
+    width: 2.8cqw;
+    height: 2.8cqw;
+    vertical-align: baseline;
+    margin-right: 0;
+    flex: 0 0 2.8cqw;
+}
+
+#pweExhibitorGenerator .pwe-badge-preview .pwe-badge-mail-icon {
+    margin-right: 0;
+    font-size: 3.1cqw;
+    vertical-align: baseline;
+    flex: 0 0 2.8cqw;
+    line-height: 1;
+}
+
+#pweExhibitorGenerator .pwe-badge-preview address {
+    position: absolute;
+    left: 3cqw;
+    top: 21.6cqw;
+    width: 56cqw;
+    font-style: normal;
+    font-size: 3.2cqw;
+    text-align: center;
+    line-height: 1.1;
+    font-weight: 500;
+    color: #111;
+}
+
+#pweExhibitorGenerator .pwe-badge-preview address strong {
+    display: block;
+    font-size: 3.5cqw;
+    letter-spacing: .08cqw;
+}
+
+#pweExhibitorGenerator .pwe-badge-preview .pwe-badge-admission {
+    position: absolute;
+    top: .5cqw;
+    left: 57.2cqw;
+    width: 5.6cqw;
+    height: 30.62cqw;
+    margin: 0;
+    writing-mode: sideways-lr;
+    text-align: center;
+    font-size: 2.3cqw;
+    line-height: 1.2;
+    font-weight: 600;
+    color: #181a17;
+}
+
+#pweExhibitorGenerator .pwe-badge-preview .pwe-badge-admission span {
+    display: block;
+    white-space: nowrap;
+}
+
+#pweExhibitorGenerator .pwe-badge-preview .pwe-badge-qr {
+    position: absolute;
+    top: .5cqw;
+    left: 63.5cqw;
+    width: 34cqw !important;
+    height: 34cqw !important;
+    display: block !important;
+    max-width: none !important;
+    max-height: none !important;
+}
+
+#pweExhibitorGenerator .pwe-exhibitor-generator__column--badge {
+    overflow: hidden;
+    position: relative;
+}
+
+#pweExhibitorGenerator .pwe-badge-preview .pwe-badge-contact-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .7cqw;
+    max-width: 100%;
+    line-height: 1.3;
+}
+
+#pweExhibitorGenerator .pwe-badge-preview .pwe-badge-contact-text {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+#pweExhibitorGenerator .pwe-badge-preview .pwe-badge-contact-row--email {
+    font-size: 2.7cqw;
+}
+#pweExhibitorGenerator .pwe-badge-preview .pwe-badge-benefits--two {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding-inline: 17cqw;
+}
+
+/* Keep the mockup in normal flow on mobile so its ratio sets the height. */
+@media (max-width: 960px) {
+    #pweExhibitorGenerator .pwe-exhibitor-generator__column--badge {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+    #pweExhibitorGenerator .pwe-badge-preview .pwe-badge-badge-mockup {
+        position: relative;
+        width: 100% !important;
+        height: auto;
+        aspect-ratio: 1400 / 1861;
+        top: auto;
+        left: auto;
+        margin: 0;
+    }
+}

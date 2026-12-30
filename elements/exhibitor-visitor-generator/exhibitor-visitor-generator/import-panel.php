@@ -31,7 +31,7 @@ $import_enabled = (static function () {
 if (!$import_enabled) return '';
 
 // Adres odbioru JSON: tutaj zmień przypisanie na docelowy endpoint, np. '/api/odbior-gosci.php'.
-$import_endpoint = wp_make_link_relative(plugin_dir_url(__FILE__) . 'assets/test_get_data.php');
+$import_endpoint = wp_make_link_relative(plugin_dir_url(__FILE__) . 'test_get_data.php');
 $import_id = wp_unique_id('pwe-visitor-import-');
 $import_en = $lang === 'en';
 $import_text = static function ($pl, $en) use ($import_en) { return esc_html($import_en ? $en : $pl); };
